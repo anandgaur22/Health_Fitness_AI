@@ -1,0 +1,21 @@
+VitalAI on-device model files
+==============================
+
+1) pose_landmarker_full.task   (Feature 1 — Pose Correction, MediaPipe)  [YOU MUST ADD THIS]
+   Download:
+   https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/latest/pose_landmarker_full.task
+   Place at: app/src/main/assets/pose_landmarker_full.task
+   Without it, the Workout screen shows a graceful "model unavailable" notice.
+
+2) health_anomaly_lstm.tflite  (Feature 3 — Anomaly Detection, TensorFlow Lite)  [INCLUDED ✓]
+   A working unrolled-LSTM model is already shipped in this folder, trained by
+   tools/anomaly_model/train_anomaly_lstm.py. It converts to pure TFLite builtins,
+   so it loads with the app's existing org.tensorflow:tensorflow-lite dependency
+   (CPU only) — no Flex / select-tf-ops needed.
+     Input tensor : [1, 7, 8]  (7-day window x 8 features, personal z-scores)
+     Output tensor: [1, 4]     (resting HR, HRV, SpO2, sleep anomaly scores)
+   To retrain on your own de-identified data, edit and re-run that script.
+   If the file is ever removed, the detector falls back to an on-device statistical
+   (z-score) detector so the feature still works — just less nuanced.
+
+See the project README for full setup instructions.

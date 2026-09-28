@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "657674637350",
+    "project_id": "vitalai-health-fitness-ai",
+    "storage_bucket": "vitalai-health-fitness-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:657674637350:android:e0cbcb619056d95ad556e7",
+        "android_client_info": {
+          "package_name": "com.anandgaur.healthfitnessai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdrXnnE6UarXbhLMNJlyBLq2vKkcu0JTI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
